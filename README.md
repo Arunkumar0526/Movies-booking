@@ -6,7 +6,7 @@ Book My Movie provides an interactive interface for users to explore movies, sea
 
 ## 📸 Project Preview
 
-![book my movie homepage](book-my-movie-homepage.png)
+![book-my-movie-homepage](book-my-movie-homepage.png)
 
 ## ✨ Features
 
