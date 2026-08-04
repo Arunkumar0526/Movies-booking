@@ -1,16 +1,123 @@
-# React + Vite
+# 🎬 Book My Movie
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive movie browsing web application built with React.js.
 
-Currently, two official plugins are available:
+Book My Movie provides an interactive interface for users to explore movies, search for movies, view movie information, and navigate through different sections of the application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Project Preview
 
-## React Compiler
+![Book My Movie Home Page](book-my-movie-homepage.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🎬 Browse featured and popular movies
+- 🔍 Search movies
+- 🎞️ Display movie posters
+- 📋 View movie details
+- ⭐ Display movie ratings
+- 🎭 Display movie genre
+- ⏱️ Display movie duration
+- 🎥 Display director information
+- 📖 Display movie descriptions
+- 🧭 Multi-page navigation
+- 📱 Responsive user interface
+- 🎨 Modern movie-card based UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📄 Pages
+
+### 🏠 Home
+Displays featured and recommended movies with movie information.
+
+### 🎬 Movies
+Allows users to browse and explore available movies.
+
+### ℹ️ About
+Provides information about the Book My Movie application.
+
+### 📞 Contact
+Provides a contact section for users.
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+
+### Libraries & Tools
+
+- React Router
+- React Hooks
+- Bootstrap
+- Vite
+- npm
+- Git
+- GitHub
+
+## 📁 Project Structure
+
+```text
+book-my-movie/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Arunkumar0526/book-my-movie.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd book-my-movie
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Open in browser
+
+Open the local development URL provided by Vite, usually:
+
+```text
+http://localhost:5173
+```
+
+## 🎯 Project Type
+
+**Frontend Web Application**
+
+This project focuses on React.js frontend development, component-based UI, client-side routing, responsive design, reusable components, and user interaction.
+
+## 👨‍💻 Developer
+
+**Arun Kumar**
+
+Python Full Stack Developer
+
+- GitHub: https://github.com/Arunkumar0526
